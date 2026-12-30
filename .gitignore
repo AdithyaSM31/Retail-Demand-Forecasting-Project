@@ -1,6 +1,9 @@
 # Raw data and the local database (too large for GitHub, download from Kaggle)
 data/
 
+# Generated Excel workbook (recreated by run_all.py)
+outputs/
+
 # Python
 .venv/
 __pycache__/

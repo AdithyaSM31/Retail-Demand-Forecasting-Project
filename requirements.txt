@@ -1,0 +1,8 @@
+duckdb==2.0.1
+pandas==3.1.2
+numpy==2.4.6
+lightgbm==4.7.0
+streamlit==1.69.0
+openpyxl==3.1.5
+xlsxwriter==3.3.7
+pytest==9.2.0
